@@ -1,10 +1,11 @@
 # Personal Profile Webpage
 
-Built with HTML and CSS, hosted on GitHub Pages.
+Plain HTML, CSS and a little JavaScript (no build step), hosted on GitHub Pages. Dark by default, light mode follows the system setting.
 
 ## Files
 - `index.html` - page structure and content
-- `style.css` - colours, fonts, layout, responsive rules
+- `style.css` - colour tokens (dark and light), fonts, layout, responsive rules
+- `script.js` - mobile menu and current-section highlight (the page works without it)
 - `profile.jpg` - profile photograph
 
 

@@ -5,129 +5,195 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shubham Patel | Software Engineering Intern Candidate</title>
   <meta name="description" content="Shubham Patel, B.Tech Computer &amp; Communication Engineering student at MIT Manipal, looking for a software engineering internship. Backend, databases, search and LLM agents. Projects, experience, skills and contact details.">
-  <meta name="theme-color" content="#0e1523">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#0b0d10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Shubham Patel | Software Engineering Intern Candidate">
   <meta property="og:description" content="B.Tech CCE student at MIT Manipal. Backend, databases, search and LLM agents. See CareerLens, a hybrid-search job assistant.">
   <meta property="og:url" content="https://shubham-patel-7.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- ===== Navigation ===== -->
   <header class="site-header">
-    <nav class="nav container">
-      <a href="#home" class="brand">Shubham Patel</a>
-      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
-      <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
-      <ul class="nav-links">
+    <nav class="nav wrap" aria-label="Main">
+      <a href="#home" class="brand">shubham<span>.patel</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul class="nav-links" id="menu">
         <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#interests">Interests</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <main>
+  <main id="main">
 
-    <!-- ===== Hero: photo, name, brief intro ===== -->
+    <!-- ===== Hero ===== -->
     <section id="home" class="hero">
-      <div class="container hero-grid">
+      <div class="wrap hero-grid">
         <div class="hero-text">
-          <p class="eyebrow">Hello, I'm</p>
+          <p class="label"><span class="dot" aria-hidden="true"></span>Open to software engineering internships</p>
           <h1>Shubham Patel</h1>
-          <p class="tagline">B.Tech CCE Student &middot; MIT Manipal &middot; Seeking a software engineering internship</p>
+          <p class="role">B.Tech CCE student &middot; MIT Manipal</p>
           <p class="lead">
-            I'm a Computer &amp; Communication Engineering student specialising in Networks.
-            I build practical software, from backend web apps and laboratory information systems to
-            CareerLens, a job-search assistant with hybrid search, using Python, Java and SQL.
+            I build practical software: backend web apps, a laboratory information system, and
+            <strong>CareerLens</strong>, a job-search assistant with hybrid keyword and embedding search.
+            I work in Python, Java and SQL.
           </p>
-          <div class="hero-actions">
+          <div class="actions">
             <a href="#contact" class="btn btn-primary">Get in touch</a>
-            <a href="#projects" class="btn btn-ghost">See my projects</a>
             <a href="https://careerlens-1kzm.onrender.com" class="btn btn-ghost" target="_blank" rel="noopener">Try CareerLens</a>
+            <a href="#projects" class="btn btn-ghost">See my projects</a>
           </div>
         </div>
         <div class="hero-photo">
-          <img src="profile.jpg" alt="Profile photograph of Shubham Patel" width="320" height="320">
+          <img src="profile.jpg" alt="Profile photograph of Shubham Patel" width="320" height="320" fetchpriority="high">
         </div>
       </div>
     </section>
 
-    <!-- ===== About Me ===== -->
+    <!-- ===== About ===== -->
     <section id="about" class="section">
-      <div class="container narrow">
-        <h2>About Me</h2>
-        <p>
-          I'm from Ranchi, Jharkhand, and I'm currently pursuing a B.Tech in Computer &amp; Communication
-          Engineering at Manipal Institute of Technology, with a specialisation in Networks.
-        </p>
-        <p>
-          Alongside my coursework I like turning real problems into working software. I've completed a
-          Java and Spring backend internship, built a Laboratory Information Management System (LIMS) for a testing and calibration
-          company, and designed a database-driven sports ladder application. Most recently I built CareerLens, a chat assistant that searches real
-          Hacker News job posts with keyword and embedding search, and deployed it with Docker and CI. I also helped organise
-          MIT Manipal's flagship fests, TechTatva '25 and Revels '26.
-        </p>
-        <ul class="facts">
-          <li><strong>From</strong> Ranchi, Jharkhand</li>
-          <li><strong>Studying at</strong> MIT Manipal (2024 &ndash; 2028)</li>
-          <li><strong>Focus</strong> Backend development, databases, search &amp; LLM agents, Networks</li>
-        </ul>
+      <div class="wrap grid-2">
+        <h2><span class="num">01</span> About</h2>
+        <div class="body">
+          <p>
+            I'm from Ranchi, Jharkhand, and I'm pursuing a B.Tech in Computer &amp; Communication
+            Engineering at Manipal Institute of Technology, with a specialisation in Networks.
+          </p>
+          <p>
+            Alongside my coursework I like turning real problems into working software. I've completed a
+            Java and Spring backend internship, built a Laboratory Information Management System (LIMS) for a testing and calibration
+            company, and designed a database-driven sports ladder application. Most recently I built CareerLens, a chat assistant that searches real
+            Hacker News job posts with keyword and embedding search, and deployed it with Docker and CI. I also helped organise
+            MIT Manipal's flagship fests, TechTatva '25 and Revels '26.
+          </p>
+          <dl class="facts">
+            <div><dt>From</dt><dd>Ranchi, Jharkhand</dd></div>
+            <div><dt>Studying at</dt><dd>MIT Manipal (2024 &ndash; 2028)</dd></div>
+            <div><dt>Focus</dt><dd>Backend development, databases, search &amp; LLM agents, Networks</dd></div>
+          </dl>
+        </div>
       </div>
     </section>
 
-    <!-- ===== Education ===== -->
-    <section id="education" class="section section-alt">
-      <div class="container narrow">
-        <h2>Education</h2>
-        <ol class="timeline">
-          <li>
-            <span class="when">2024 &ndash; 2028 (Expected)</span>
-            <h3>B.Tech, Computer &amp; Communication Engineering</h3>
-            <p class="where">Manipal Institute of Technology (MIT Manipal)</p>
-            <p>Specialisation in Networks. CGPA: 6.26 / 10 (through Semester 4).</p>
-          </li>
-          <li>
-            <span class="when">2022 &ndash; 2023</span>
-            <h3>Class XII (CBSE)</h3>
-            <p class="where">Jawahar Vidya Mandir, Shyamali, Ranchi</p>
-            <p>Scored 81%.</p>
-          </li>
-          <li>
-            <span class="when">2020 &ndash; 2021</span>
-            <h3>Class X (CBSE)</h3>
-            <p class="where">Oxford Public School, Ranchi</p>
-            <p>Scored 94.8%.</p>
-          </li>
-        </ol>
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section alt">
+      <div class="wrap">
+        <h2><span class="num">02</span> Projects</h2>
 
-        <h3 class="subhead">Relevant coursework</h3>
-        <ul class="chips">
-          <li>Data Structures &amp; Algorithms</li>
-          <li>Database Management Systems</li>
-          <li>Operating Systems</li>
-          <li>Computer Networks</li>
-          <li>Object-Oriented Programming</li>
-          <li>Compiler Design</li>
-        </ul>
+        <article class="project featured">
+          <div class="project-head">
+            <p class="label">Featured &middot; 2026</p>
+            <h3>CareerLens</h3>
+            <ul class="tags" aria-label="Technologies">
+              <li>Python</li><li>FastAPI</li><li>SQLite FTS5</li><li>Embeddings</li><li>Docker</li><li>GitHub Actions</li>
+            </ul>
+          </div>
+          <div class="project-body">
+            <ul class="points">
+              <li>A job-search chat assistant over 662 real Hacker News &ldquo;Who is hiring&rdquo; posts. Keyword search (BM25) and MiniLM embeddings are merged with reciprocal rank fusion, and a daily refresh never creates duplicates (a re-run inserted 0 and left 662 unchanged).</li>
+              <li>Evaluated on 34 hand-written queries: MRR@10 was 0.974 for hybrid, 0.951 for BM25 and 0.826 for embeddings alone. The labels were drafted by an AI and are not yet human-reviewed. Cut peak embedding memory from about 1.7 GB to 0.4 GB to fit a 512 MB host.</li>
+              <li>Includes a Claude tool-use agent where picks must come from search results and job details come from the database. It is tested with a mocked LLM (34 tests); the live demo runs in search-only mode.</li>
+            </ul>
+            <p class="links">
+              <a href="https://careerlens-1kzm.onrender.com" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/shubham-patel-7/careerlens_job_assn" target="_blank" rel="noopener">Source code</a>
+            </p>
+            <p class="note">The demo runs on a free host, so the first load after a pause can take about a minute.</p>
+          </div>
+        </article>
+
+        <h3 class="group">Machine learning</h3>
+        <div class="cards">
+          <article class="project">
+            <h3>Engine Predictive Maintenance</h3>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>PyTorch</li><li>XGBoost</li><li>scikit-learn</li><li>Streamlit</li></ul>
+            <ul class="points">
+              <li>Predicts the remaining useful life of turbofan engines on NASA C-MAPSS with Random Forest, XGBoost and a 3-seed LSTM ensemble, split by engine to avoid leakage.</li>
+              <li>XGBoost RMSE 13.86; the LSTM ensemble is most accurate near failure (RMSE 3.99 within 30 cycles) and catches 23 of 25 real failures at a 30-cycle alert, though that is largely a threshold effect and the ranking metrics show the models are nearly equal. A paired bootstrap shows the overall model differences are not statistically clear, and the write-up says so.</li>
+            </ul>
+            <p class="links">
+              <a href="https://engine-rul-demo.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/shubham-patel-7/engine-rul-predictive-maintenance" target="_blank" rel="noopener">Code and write-up</a>
+            </p>
+          </article>
+          <article class="project">
+            <h3>ML vs Deep Learning for IoT Intrusion Detection</h3>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>scikit-learn</li><li>Keras</li><li>Streamlit</li></ul>
+            <ul class="points">
+              <li>Information Security Lab team project (four students): five classifiers (Decision Tree, Random Forest, SVM, MLP, LSTM) compared on the CICIoT2023 IoT traffic dataset with the same data, split and tuning budget, reported over 3 seeds.</li>
+              <li>The Random Forest wins (macro-F1 0.759); the MLP and LSTM tie at about 0.72 while costing far more training time (264&ndash;477 s against 2.5&ndash;113 s). All five flag 24&ndash;33% of benign flows as attacks, and unseen attack types are flagged (93&ndash;97%) but given the right category only 48&ndash;53% of the time.</li>
+            </ul>
+            <p class="links">
+              <a href="https://nsl-kdd-ids-demo.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/shubham-patel-7/network-intrusion-detection" target="_blank" rel="noopener">Code and write-up</a>
+            </p>
+          </article>
+          <article class="project">
+            <h3>Document Q&amp;A with RAG</h3>
+            <ul class="tags" aria-label="Technologies"><li>Python</li><li>FAISS</li><li>BM25</li><li>sentence-transformers</li><li>Streamlit</li></ul>
+            <ul class="points">
+              <li>Answers questions about PDFs and cites the page each answer came from. Retrieval fuses FAISS vectors and BM25 with reciprocal rank fusion; answer backends are pluggable (Claude, any OpenAI-compatible endpoint, or an offline extractive answerer).</li>
+              <li>On 25 hand-labelled questions, hybrid MiniLM + BM25 puts the gold page in the top 3 for all 25 (Hit@3 1.00, MRR 0.95). The evaluation exposed a ranking bug, which was fixed with a regression test.</li>
+            </ul>
+            <p class="links">
+              <a href="https://rag-docqua-demo.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/shubham-patel-7/rag-document-qa" target="_blank" rel="noopener">Code and write-up</a>
+            </p>
+          </article>
+        </div>
+        <p class="note">The Streamlit demos sleep when idle. If one shows a sleeping notice, click &ldquo;Yes, get this app back up!&rdquo; and wait about a minute.</p>
+
+        <h3 class="group">Software and coursework</h3>
+        <div class="cards">
+          <article class="project">
+            <h3>ForenTec LIMS <span class="when">2025 &ndash; Present</span></h3>
+            <ul class="tags" aria-label="Technologies"><li>JavaFX</li><li>JDK 21</li></ul>
+            <ul class="points">
+              <li>Developed a Laboratory Information Management System (LIMS) for a testing and calibration company, automating test report, certificate, and raw data sheet generation.</li>
+              <li>Replaced manual, spreadsheet-based workflows across SRF, ION sheet, and Raw Data Sheet documentation.</li>
+            </ul>
+          </article>
+          <article class="project">
+            <h3>RankSphere <span class="when">2026</span></h3>
+            <ul class="tags" aria-label="Technologies"><li>MySQL</li><li>Python</li><li>Flask</li></ul>
+            <ul class="points">
+              <li>Designed and built a sports ladder management system as a Database Systems Lab mini project.</li>
+              <li>Implemented schema design, database triggers, and stored procedures behind a role-based web application.</li>
+            </ul>
+          </article>
+          <article class="project">
+            <h3>FindIt <span class="when">2026</span></h3>
+            <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <ul class="points">
+              <li>Built a full-stack web application with a teammate for the Web Technology course.</li>
+            </ul>
+            <p class="links">
+              <a href="https://github.com/shubham-patel-7/findit" target="_blank" rel="noopener">Source code</a>
+            </p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- ===== Experience & Leadership ===== -->
+    <!-- ===== Experience ===== -->
     <section id="experience" class="section">
-      <div class="container narrow">
-        <h2>Experience</h2>
-        <ol class="timeline timeline-plain">
+      <div class="wrap grid-2">
+        <h2><span class="num">03</span> Experience</h2>
+        <ol class="rows">
           <li>
-            <span class="when">July 2025 &ndash; September 2025</span>
+            <p class="when">July 2025 &ndash; September 2025</p>
             <h3>Java Development Intern</h3>
             <p class="where">1stop.ai &middot; Remote</p>
             <ul class="points">
@@ -136,7 +202,7 @@
             </ul>
           </li>
           <li>
-            <span class="when">October 2025 &ndash; February 2026</span>
+            <p class="when">October 2025 &ndash; February 2026</p>
             <h3>Organising Committee &ndash; Logistics</h3>
             <p class="where">MIT Manipal</p>
             <ul class="points">
@@ -147,243 +213,90 @@
       </div>
     </section>
 
-    <!-- ===== Projects ===== -->
-    <section id="projects" class="section section-alt">
-      <div class="container narrow">
-        <h2>Projects</h2>
-        <div class="project-grid">
-          <article class="skill-card project project-featured">
-            <span class="when">2026 &middot; Featured</span>
-            <h3>CareerLens</h3>
-            <ul class="chips chips-tight">
-              <li>Python</li>
-              <li>FastAPI</li>
-              <li>SQLite FTS5</li>
-              <li>Embeddings</li>
-              <li>Docker</li>
-              <li>GitHub Actions</li>
-            </ul>
-            <ul class="points">
-              <li>A job-search chat assistant over 662 real Hacker News &ldquo;Who is hiring&rdquo; posts. Keyword search (BM25) and MiniLM embeddings are merged with reciprocal rank fusion, and a daily refresh never creates duplicates (a re-run inserted 0 and left 662 unchanged).</li>
-              <li>Evaluated on 34 hand-written queries: MRR@10 was 0.974 for hybrid, 0.951 for BM25 and 0.826 for embeddings alone. The labels were drafted by an AI and are not yet human-reviewed. Cut peak embedding memory from about 1.7 GB to 0.4 GB to fit a 512 MB host.</li>
-              <li>Includes a Claude tool-use agent where picks must come from search results and job details come from the database. It is tested with a mocked LLM (34 tests); the live demo runs in search-only mode.</li>
-            </ul>
-            <p class="project-links">
-              <a href="https://careerlens-1kzm.onrender.com" target="_blank" rel="noopener">Live demo</a>
-              <a href="https://github.com/shubham-patel-7/careerlens_job_assn" target="_blank" rel="noopener">Source code</a>
-            </p>
-            <p class="note">The demo runs on a free host, so the first load after a pause can take about a minute.</p>
-          </article>
-          <article class="skill-card project">
-            <span class="when">Machine learning</span>
-            <h3>Engine Predictive Maintenance</h3>
-            <ul class="chips chips-tight">
-              <li>Python</li>
-              <li>PyTorch</li>
-              <li>XGBoost</li>
-              <li>scikit-learn</li>
-              <li>Streamlit</li>
-            </ul>
-            <ul class="points">
-              <li>Predicts the remaining useful life of turbofan engines on NASA C-MAPSS with Random Forest, XGBoost and a 3-seed LSTM ensemble, split by engine to avoid leakage.</li>
-              <li>XGBoost RMSE 13.86; the LSTM ensemble is most accurate near failure (RMSE 3.99 within 30 cycles) and catches 23 of 25 real failures at a 30-cycle alert. A paired bootstrap shows the overall model differences are not statistically clear, and the write-up says so.</li>
-            </ul>
-            <p class="project-links">
-              <a href="https://engine-rul-demo.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
-              <a href="https://github.com/shubham-patel-7/engine-rul-predictive-maintenance" target="_blank" rel="noopener">Code and write-up</a>
-            </p>
-          </article>
-          <article class="skill-card project">
-            <span class="when">Machine learning</span>
-            <h3>Network Intrusion Detection (NSL-KDD)</h3>
-            <ul class="chips chips-tight">
-              <li>Python</li>
-              <li>PyTorch</li>
-              <li>XGBoost</li>
-              <li>scikit-learn</li>
-              <li>Streamlit</li>
-            </ul>
-            <ul class="points">
-              <li>Asks whether a model trained on known attacks can catch new ones: logistic regression, random forest, XGBoost and a PyTorch MLP on identical preprocessing, 3 seeds each.</li>
-              <li>Validation F1 of about 0.998 drops to 0.74&ndash;0.81 on the official test set, which holds 17 unseen attack types. Models detect 71&ndash;81% of known attack types but only 31&ndash;42% of novel ones.</li>
-            </ul>
-            <p class="project-links">
-              <a href="https://nsl-kdd-ids-demo.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
-              <a href="https://github.com/shubham-patel-7/nsl-kdd-intrusion-detection" target="_blank" rel="noopener">Code and write-up</a>
-            </p>
-          </article>
-          <article class="skill-card project">
-            <span class="when">Machine learning</span>
-            <h3>Document Q&amp;A with RAG</h3>
-            <ul class="chips chips-tight">
-              <li>Python</li>
-              <li>FAISS</li>
-              <li>BM25</li>
-              <li>sentence-transformers</li>
-              <li>Streamlit</li>
-            </ul>
-            <ul class="points">
-              <li>Answers questions about PDFs and cites the page each answer came from. Retrieval fuses FAISS vectors and BM25 with reciprocal rank fusion; answer backends are pluggable (Claude, any OpenAI-compatible endpoint, or an offline extractive answerer).</li>
-              <li>On 25 hand-labelled questions, hybrid MiniLM + BM25 puts the gold page in the top 3 for all 25 (Hit@3 1.00, MRR 0.95). The evaluation exposed a ranking bug, which was fixed with a regression test.</li>
-            </ul>
-            <p class="project-links">
-              <a href="https://rag-docqua-demo.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
-              <a href="https://github.com/shubham-patel-7/rag-document-qa" target="_blank" rel="noopener">Code and write-up</a>
-            </p>
-          </article>
-          <article class="skill-card project">
-            <span class="when">2025 &ndash; Present</span>
-            <h3>ForenTec LIMS</h3>
-            <ul class="chips chips-tight">
-              <li>JavaFX</li>
-              <li>JDK 21</li>
-            </ul>
-            <ul class="points">
-              <li>Developed a Laboratory Information Management System (LIMS) for a testing and calibration company, automating test report, certificate, and raw data sheet generation.</li>
-              <li>Replaced manual, spreadsheet-based workflows across SRF, ION sheet, and Raw Data Sheet documentation.</li>
-            </ul>
-          </article>
-          <article class="skill-card project">
-            <span class="when">2026</span>
-            <h3>RankSphere</h3>
-            <ul class="chips chips-tight">
-              <li>MySQL</li>
-              <li>Python</li>
-              <li>Flask</li>
-            </ul>
-            <ul class="points">
-              <li>Designed and built a sports ladder management system as a Database Systems Lab mini project.</li>
-              <li>Implemented schema design, database triggers, and stored procedures behind a role-based web application.</li>
-            </ul>
-          </article>
-          <article class="skill-card project">
-            <span class="when">2026</span>
-            <h3>FindIt</h3>
-            <ul class="chips chips-tight">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-            </ul>
-            <ul class="points">
-              <li>Built a full-stack web application with a teammate for the Web Technology course.</li>
-            </ul>
-            <p class="project-links">
-              <a href="https://github.com/shubham-patel-7/findit" target="_blank" rel="noopener">Source code</a>
-            </p>
-          </article>
+    <!-- ===== Education ===== -->
+    <section id="education" class="section alt">
+      <div class="wrap grid-2">
+        <h2><span class="num">04</span> Education</h2>
+        <div class="body">
+          <ol class="rows">
+            <li>
+              <p class="when">2024 &ndash; 2028 (Expected)</p>
+              <h3>B.Tech, Computer &amp; Communication Engineering</h3>
+              <p class="where">Manipal Institute of Technology (MIT Manipal)</p>
+              <p>Specialisation in Networks. CGPA: 6.26 / 10 (through Semester 4).</p>
+            </li>
+            <li>
+              <p class="when">2022 &ndash; 2023</p>
+              <h3>Class XII (CBSE)</h3>
+              <p class="where">Jawahar Vidya Mandir, Shyamali, Ranchi</p>
+              <p>Scored 81%.</p>
+            </li>
+            <li>
+              <p class="when">2020 &ndash; 2021</p>
+              <h3>Class X (CBSE)</h3>
+              <p class="where">Oxford Public School, Ranchi</p>
+              <p>Scored 94.8%.</p>
+            </li>
+          </ol>
+          <h3 class="group">Relevant coursework</h3>
+          <ul class="tags">
+            <li>Data Structures &amp; Algorithms</li>
+            <li>Database Management Systems</li>
+            <li>Operating Systems</li>
+            <li>Computer Networks</li>
+            <li>Object-Oriented Programming</li>
+            <li>Compiler Design</li>
+          </ul>
         </div>
-        <p class="more">The Streamlit demos sleep when idle. If one shows a sleeping notice, click &ldquo;Yes, get this app back up!&rdquo; and wait about a minute.</p>
       </div>
     </section>
 
     <!-- ===== Skills ===== -->
     <section id="skills" class="section">
-      <div class="container narrow">
-        <h2>Skills</h2>
-        <div class="skills-grid">
-          <div class="skill-card">
-            <h3>Languages</h3>
-            <ul class="chips">
-              <li>Java</li>
-              <li>C</li>
-              <li>Python</li>
-              <li>SQL</li>
-              <li>JavaScript</li>
-              <li>HTML</li>
-              <li>CSS</li>
-            </ul>
-          </div>
-          <div class="skill-card">
-            <h3>Frameworks</h3>
-            <ul class="chips">
-              <li>JavaFX</li>
-              <li>Spring</li>
-              <li>Flask</li>
-              <li>FastAPI</li>
-            </ul>
-          </div>
-          <div class="skill-card">
-            <h3>Tools &amp; Platforms</h3>
-            <ul class="chips">
-              <li>Git</li>
-              <li>GitHub</li>
-              <li>GitHub Actions</li>
-              <li>Docker</li>
-              <li>MySQL</li>
-              <li>SQLite</li>
-            </ul>
-          </div>
-          <div class="skill-card">
-            <h3>Machine learning</h3>
-            <ul class="chips">
-              <li>PyTorch</li>
-              <li>XGBoost</li>
-              <li>scikit-learn</li>
-              <li>FAISS</li>
-              <li>Streamlit</li>
-            </ul>
-          </div>
-          <div class="skill-card">
-            <h3>Search &amp; AI</h3>
-            <ul class="chips">
-              <li>BM25 / FTS5</li>
-              <li>Embeddings</li>
-              <li>Rank fusion</li>
-              <li>Retrieval evals</li>
-              <li>LLM tool use</li>
-            </ul>
-          </div>
+      <div class="wrap grid-2">
+        <h2><span class="num">05</span> Skills</h2>
+        <div class="body">
+          <dl class="skills">
+            <div><dt>Languages</dt><dd><ul class="tags"><li>Java</li><li>C</li><li>Python</li><li>SQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul></dd></div>
+            <div><dt>Frameworks</dt><dd><ul class="tags"><li>JavaFX</li><li>Spring</li><li>Flask</li><li>FastAPI</li></ul></dd></div>
+            <div><dt>Tools &amp; platforms</dt><dd><ul class="tags"><li>Git</li><li>GitHub</li><li>GitHub Actions</li><li>Docker</li><li>MySQL</li><li>SQLite</li></ul></dd></div>
+            <div><dt>Machine learning</dt><dd><ul class="tags"><li>PyTorch</li><li>XGBoost</li><li>scikit-learn</li><li>FAISS</li><li>Streamlit</li></ul></dd></div>
+            <div><dt>Search &amp; AI</dt><dd><ul class="tags"><li>BM25 / FTS5</li><li>Embeddings</li><li>Rank fusion</li><li>Retrieval evals</li><li>LLM tool use</li></ul></dd></div>
+          </dl>
+
+          <h3 class="group">Interests</h3>
+          <ul class="interests">
+            <li><strong>Backend development</strong> Building Java and Spring applications and web back ends.</li>
+            <li><strong>Search &amp; LLM agents</strong> Hybrid retrieval, measuring it honestly, and agents that stay grounded in data.</li>
+            <li><strong>Databases</strong> Schema design, triggers and stored procedures.</li>
+            <li><strong>Networks</strong> The area I'm specialising in at MIT Manipal.</li>
+            <li><strong>Organising events</strong> Logistics for large technical and cultural fests.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- ===== Interests / Hobbies ===== -->
-    <section id="interests" class="section section-alt">
-      <div class="container narrow">
-        <h2>Interests</h2>
-        <div class="interest-grid">
-          <article class="interest">
-            <h3>Backend development</h3>
-            <p>Building Java and Spring applications and web back ends.</p>
-          </article>
-          <article class="interest">
-            <h3>Search &amp; LLM agents</h3>
-            <p>Hybrid retrieval, measuring it honestly, and agents that stay grounded in data.</p>
-          </article>
-          <article class="interest">
-            <h3>Databases</h3>
-            <p>Schema design, triggers and stored procedures.</p>
-          </article>
-          <article class="interest">
-            <h3>Networks</h3>
-            <p>The area I'm specialising in at MIT Manipal.</p>
-          </article>
-          <article class="interest">
-            <h3>Organising events</h3>
-            <p>Logistics for large technical and cultural fests.</p>
-          </article>
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section alt">
+      <div class="wrap grid-2">
+        <h2><span class="num">06</span> Contact</h2>
+        <div class="body">
+          <p>I'd be glad to hear from you, especially about internship opportunities. Reach out through any of these.</p>
+          <ul class="contact">
+            <li><a href="mailto:s4shubhampatel@gmail.com">s4shubhampatel@gmail.com</a></li>
+            <li><a href="https://github.com/Shubham-patel-7" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/shubham-patel-6b931227a" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
         </div>
-      </div>
-    </section>
-
-    <!-- ===== Contact & Social ===== -->
-    <section id="contact" class="section">
-      <div class="container narrow">
-        <h2>Contact</h2>
-        <p>I'd be glad to hear from you. Reach out through any of these.</p>
-        <ul class="contact-list">
-          <li><a href="mailto:s4shubhampatel@gmail.com">s4shubhampatel@gmail.com</a></li>
-          <li><a href="https://github.com/Shubham-patel-7" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/shubham-patel-6b931227a" target="_blank" rel="noopener">LinkedIn</a></li>
-        </ul>
       </div>
     </section>
 
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Shubham Patel. Built with HTML &amp; CSS and hosted on GitHub Pages.</p>
+    <div class="wrap"><p>&copy; 2026 Shubham Patel. Plain HTML, CSS and a little JavaScript, hosted on GitHub Pages.</p></div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
