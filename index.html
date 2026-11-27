@@ -175,6 +175,63 @@
             <p class="note">The demo runs on a free host, so the first load after a pause can take about a minute.</p>
           </article>
           <article class="skill-card project">
+            <span class="when">Machine learning</span>
+            <h3>Engine Predictive Maintenance</h3>
+            <ul class="chips chips-tight">
+              <li>Python</li>
+              <li>PyTorch</li>
+              <li>XGBoost</li>
+              <li>scikit-learn</li>
+              <li>Streamlit</li>
+            </ul>
+            <ul class="points">
+              <li>Predicts the remaining useful life of turbofan engines on NASA C-MAPSS with Random Forest, XGBoost and a 3-seed LSTM ensemble, split by engine to avoid leakage.</li>
+              <li>XGBoost RMSE 13.86; the LSTM ensemble is most accurate near failure (RMSE 3.99 within 30 cycles) and catches 23 of 25 real failures at a 30-cycle alert. A paired bootstrap shows the overall model differences are not statistically clear, and the write-up says so.</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://engine-rul-demo.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/shubham-patel-7/engine-rul-predictive-maintenance" target="_blank" rel="noopener">Code and write-up</a>
+            </p>
+          </article>
+          <article class="skill-card project">
+            <span class="when">Machine learning</span>
+            <h3>Network Intrusion Detection (NSL-KDD)</h3>
+            <ul class="chips chips-tight">
+              <li>Python</li>
+              <li>PyTorch</li>
+              <li>XGBoost</li>
+              <li>scikit-learn</li>
+              <li>Streamlit</li>
+            </ul>
+            <ul class="points">
+              <li>Asks whether a model trained on known attacks can catch new ones: logistic regression, random forest, XGBoost and a PyTorch MLP on identical preprocessing, 3 seeds each.</li>
+              <li>Validation F1 of about 0.998 drops to 0.74&ndash;0.81 on the official test set, which holds 17 unseen attack types. Models detect 71&ndash;81% of known attack types but only 31&ndash;42% of novel ones.</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://nsl-kdd-ids-demo.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/shubham-patel-7/nsl-kdd-intrusion-detection" target="_blank" rel="noopener">Code and write-up</a>
+            </p>
+          </article>
+          <article class="skill-card project">
+            <span class="when">Machine learning</span>
+            <h3>Document Q&amp;A with RAG</h3>
+            <ul class="chips chips-tight">
+              <li>Python</li>
+              <li>FAISS</li>
+              <li>BM25</li>
+              <li>sentence-transformers</li>
+              <li>Streamlit</li>
+            </ul>
+            <ul class="points">
+              <li>Answers questions about PDFs and cites the page each answer came from. Retrieval fuses FAISS vectors and BM25 with reciprocal rank fusion; answer backends are pluggable (Claude, any OpenAI-compatible endpoint, or an offline extractive answerer).</li>
+              <li>On 25 hand-labelled questions, hybrid MiniLM + BM25 puts the gold page in the top 3 for all 25 (Hit@3 1.00, MRR 0.95). The evaluation exposed a ranking bug, which was fixed with a regression test.</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://rag-docqua-demo.streamlit.app/" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/shubham-patel-7/rag-document-qa" target="_blank" rel="noopener">Code and write-up</a>
+            </p>
+          </article>
+          <article class="skill-card project">
             <span class="when">2025 &ndash; Present</span>
             <h3>ForenTec LIMS</h3>
             <ul class="chips chips-tight">
@@ -215,7 +272,7 @@
             </p>
           </article>
         </div>
-        <p class="more">Machine learning coursework projects are on a <a href="https://shubham-patel-7.github.io/ml-portfolio/">separate page</a>.</p>
+        <p class="more">The Streamlit demos sleep when idle. If one shows a sleeping notice, click &ldquo;Yes, get this app back up!&rdquo; and wait about a minute.</p>
       </div>
     </section>
 
@@ -254,6 +311,16 @@
               <li>Docker</li>
               <li>MySQL</li>
               <li>SQLite</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Machine learning</h3>
+            <ul class="chips">
+              <li>PyTorch</li>
+              <li>XGBoost</li>
+              <li>scikit-learn</li>
+              <li>FAISS</li>
+              <li>Streamlit</li>
             </ul>
           </div>
           <div class="skill-card">
