@@ -186,3 +186,11 @@ a:focus-visible, .nav-toggle:focus-visible + .nav-burger { outline: 3px solid va
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* ===== Featured project, links, notes ===== */
+.project-featured { grid-column: 1 / -1; border-color: var(--accent); }
+.project-links { display: flex; flex-wrap: wrap; gap: 0.7rem; margin: 1rem 0 0; }
+.project-links a { padding: 0.4rem 1rem; border: 1px solid var(--accent); border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 0.92rem; }
+.project-links a:hover { background: var(--accent); color: var(--on-accent); }
+.note { margin: 0.8rem 0 0; font-size: 0.85rem; color: var(--ink-soft); }
+.more { margin-top: 1.4rem; color: var(--ink-soft); }

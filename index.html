@@ -3,8 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shubham Patel | Personal Profile</title>
-  <meta name="description" content="Shubham Patel, B.Tech Computer &amp; Communication Engineering student at MIT Manipal: education, experience, projects, skills and contact details.">
+  <title>Shubham Patel | Software Engineering Intern Candidate</title>
+  <meta name="description" content="Shubham Patel, B.Tech Computer &amp; Communication Engineering student at MIT Manipal, looking for a software engineering internship. Backend, databases, search and LLM agents. Projects, experience, skills and contact details.">
+  <meta name="theme-color" content="#0e1523">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shubham Patel | Software Engineering Intern Candidate">
+  <meta property="og:description" content="B.Tech CCE student at MIT Manipal. Backend, databases, search and LLM agents. See CareerLens, a hybrid-search job assistant.">
+  <meta property="og:url" content="https://shubham-patel-7.github.io/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -38,15 +43,16 @@
         <div class="hero-text">
           <p class="eyebrow">Hello, I'm</p>
           <h1>Shubham Patel</h1>
-          <p class="tagline">B.Tech CCE Student &middot; MIT Manipal</p>
+          <p class="tagline">B.Tech CCE Student &middot; MIT Manipal &middot; Seeking a software engineering internship</p>
           <p class="lead">
             I'm a Computer &amp; Communication Engineering student specialising in Networks.
-            I enjoy building practical software, from backend web apps to laboratory information systems,
-            using Java, Python and SQL.
+            I build practical software, from backend web apps and laboratory information systems to
+            CareerLens, a job-search assistant with hybrid search, using Python, Java and SQL.
           </p>
           <div class="hero-actions">
             <a href="#contact" class="btn btn-primary">Get in touch</a>
             <a href="#projects" class="btn btn-ghost">See my projects</a>
+            <a href="https://careerlens-1kzm.onrender.com" class="btn btn-ghost" target="_blank" rel="noopener">Try CareerLens</a>
           </div>
         </div>
         <div class="hero-photo">
@@ -66,13 +72,14 @@
         <p>
           Alongside my coursework I like turning real problems into working software. I've completed a
           Java and Spring backend internship, built a Laboratory Information Management System (LIMS) for a testing and calibration
-          company, and designed a database-driven sports ladder application. I also helped organise
+          company, and designed a database-driven sports ladder application. Most recently I built CareerLens, a chat assistant that searches real
+          Hacker News job posts with keyword and embedding search, and deployed it with Docker and CI. I also helped organise
           MIT Manipal's flagship fests, TechTatva '25 and Revels '26.
         </p>
         <ul class="facts">
           <li><strong>From</strong> Ranchi, Jharkhand</li>
           <li><strong>Studying at</strong> MIT Manipal (2024 &ndash; 2028)</li>
-          <li><strong>Focus</strong> Backend development, databases, Networks</li>
+          <li><strong>Focus</strong> Backend development, databases, search &amp; LLM agents, Networks</li>
         </ul>
       </div>
     </section>
@@ -145,6 +152,28 @@
       <div class="container narrow">
         <h2>Projects</h2>
         <div class="project-grid">
+          <article class="skill-card project project-featured">
+            <span class="when">2026 &middot; Featured</span>
+            <h3>CareerLens</h3>
+            <ul class="chips chips-tight">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>SQLite FTS5</li>
+              <li>Embeddings</li>
+              <li>Docker</li>
+              <li>GitHub Actions</li>
+            </ul>
+            <ul class="points">
+              <li>A job-search chat assistant over 662 real Hacker News &ldquo;Who is hiring&rdquo; posts. Keyword search (BM25) and MiniLM embeddings are merged with reciprocal rank fusion, and a daily refresh never creates duplicates (a re-run inserted 0 and left 662 unchanged).</li>
+              <li>Evaluated on 34 hand-written queries: MRR@10 was 0.974 for hybrid, 0.951 for BM25 and 0.826 for embeddings alone. The labels were drafted by an AI and are not yet human-reviewed. Cut peak embedding memory from about 1.7 GB to 0.4 GB to fit a 512 MB host.</li>
+              <li>Includes a Claude tool-use agent where picks must come from search results and job details come from the database. It is tested with a mocked LLM (34 tests); the live demo runs in search-only mode.</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://careerlens-1kzm.onrender.com" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/shubham-patel-7/careerlens_job_assn" target="_blank" rel="noopener">Source code</a>
+            </p>
+            <p class="note">The demo runs on a free host, so the first load after a pause can take about a minute.</p>
+          </article>
           <article class="skill-card project">
             <span class="when">2025 &ndash; Present</span>
             <h3>ForenTec LIMS</h3>
@@ -170,7 +199,23 @@
               <li>Implemented schema design, database triggers, and stored procedures behind a role-based web application.</li>
             </ul>
           </article>
+          <article class="skill-card project">
+            <span class="when">2026</span>
+            <h3>FindIt</h3>
+            <ul class="chips chips-tight">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <ul class="points">
+              <li>Built a full-stack web application with a teammate for the Web Technology course.</li>
+            </ul>
+            <p class="project-links">
+              <a href="https://github.com/shubham-patel-7/findit" target="_blank" rel="noopener">Source code</a>
+            </p>
+          </article>
         </div>
+        <p class="more">Machine learning coursework projects are on a <a href="https://shubham-patel-7.github.io/ml-portfolio/">separate page</a>.</p>
       </div>
     </section>
 
@@ -197,13 +242,28 @@
               <li>JavaFX</li>
               <li>Spring</li>
               <li>Flask</li>
+              <li>FastAPI</li>
             </ul>
           </div>
           <div class="skill-card">
             <h3>Tools &amp; Platforms</h3>
             <ul class="chips">
+              <li>Git</li>
               <li>GitHub</li>
+              <li>GitHub Actions</li>
+              <li>Docker</li>
               <li>MySQL</li>
+              <li>SQLite</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Search &amp; AI</h3>
+            <ul class="chips">
+              <li>BM25 / FTS5</li>
+              <li>Embeddings</li>
+              <li>Rank fusion</li>
+              <li>Retrieval evals</li>
+              <li>LLM tool use</li>
             </ul>
           </div>
         </div>
@@ -218,6 +278,10 @@
           <article class="interest">
             <h3>Backend development</h3>
             <p>Building Java and Spring applications and web back ends.</p>
+          </article>
+          <article class="interest">
+            <h3>Search &amp; LLM agents</h3>
+            <p>Hybrid retrieval, measuring it honestly, and agents that stay grounded in data.</p>
           </article>
           <article class="interest">
             <h3>Databases</h3>
